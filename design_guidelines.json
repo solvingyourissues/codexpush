@@ -1,0 +1,129 @@
+{
+  "project_name": "Purr & Wag - Playful Pet Store",
+  "app_type": "landing_page",
+  "design_philosophy": {
+    "identity": "E1 - The Anti-AI Designer",
+    "core_principle": "Vibrant Play - A fusion of boutique aesthetics and joyful energy. Not just a store, but a celebration of the pet bond.",
+    "emotion": "Joy, Warmth, Zoomies, Trust",
+    "target_audience": "Pet owners who treat pets like children (Fur-babies)."
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Fraunces, serif",
+      "body": "Quicksand, sans-serif",
+      "accent": "Chicle, serif"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-bold tracking-tight leading-[0.9]",
+      "h2": "text-4xl md:text-5xl font-semibold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-medium",
+      "body_lg": "text-lg md:text-xl leading-relaxed",
+      "body": "text-base leading-relaxed"
+    },
+    "instructions": "Use Fraunces for all Headings. It has a 'soft' character that feels premium yet cuddly. Use Quicksand for all UI text and body copy for maximum readability. Use Chicle for price tags or 'Sale' stickers ONLY."
+  },
+  "colors": {
+    "palette": {
+      "background": "#FFFBF5",
+      "foreground": "#26547C",
+      "primary": "#FF8FAB",
+      "secondary": "#FFD166",
+      "accent": "#06D6A0",
+      "muted": "#F4F1EA",
+      "border": "#E5E0D8",
+      "card": "#FFFFFF"
+    },
+    "usage": {
+      "background": "bg-[#FFFBF5] (Warm Cream)",
+      "text_main": "text-[#26547C] (Deep Ocean Blue - softer than black)",
+      "primary_btn": "bg-[#FF8FAB] hover:bg-[#FF7AA2] text-white",
+      "secondary_element": "bg-[#FFD166] (Sunny Yellow) - Use for highlights/blobs",
+      "success_accent": "text-[#06D6A0] (Minty Teal)"
+    }
+  },
+  "visual_enhancers": {
+    "radius": "rounded-3xl",
+    "shadows": "shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)]",
+    "gradients": "bg-gradient-to-br from-[#FF8FAB] to-[#FFD166] (Use sparingly for buttons or active states)",
+    "textures": "Add a subtle 'noise' overlay (opacity-5) on the background to remove digital flatness."
+  },
+  "components": {
+    "buttons": {
+      "primary": "rounded-full px-8 py-4 font-bold text-lg transition-transform hover:scale-105 active:scale-95 shadow-lg shadow-pink-200",
+      "secondary": "rounded-full px-8 py-4 font-bold text-lg bg-white border-2 border-[#FF8FAB] text-[#FF8FAB] hover:bg-[#FF8FAB] hover:text-white transition-colors"
+    },
+    "cards": {
+      "style": "bg-white rounded-[2rem] p-8 border border-stone-100/50 shadow-sm hover:-translate-y-1 transition-all duration-300"
+    }
+  },
+  "layout_strategy": {
+    "grid_system": "Bento Grid Mode A (Asymmetric)",
+    "spacing": "Generous. Use p-12 or p-24 for section padding. Don't crowd the animals.",
+    "container": "max-w-7xl mx-auto px-6"
+  },
+  "image_urls": {
+    "hero_section": [
+      {
+        "url": "https://images.unsplash.com/photo-1580597095981-8d21aa8cdfed?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwxfHxoYXBweSUyMGRvZyUyMHBsYXlpbmclMjB3aXRoJTIwY29sb3JmdWwlMjB0b3klMjBzdHVkaW8lMjBzaG90fGVufDB8fHx8MTc3MjY5NDIyNnww&ixlib=rb-4.1.0&q=85",
+        "description": "Hero Image: Happy Chihuahua playing with pink toy. Use as main visual.",
+        "category": "hero"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1759606861568-0c611a108665?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwzfHxjYXQlMjBwbGF5aW5nJTIwd2l0aCUyMHRveXxlbnwwfHx8fDE3NzI2OTQyNDh8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Secondary Hero: Black cat with colorful toy. Use for 'Cats' section or offset hero.",
+        "category": "hero"
+      }
+    ],
+    "products": [
+      {
+        "url": "https://images.unsplash.com/photo-1684882726821-2999db517441?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwxfHxkb2clMjBmb29kJTIwYmFnfGVufDB8fHx8MTc3MjY5NDI0Nnww&ixlib=rb-4.1.0&q=85",
+        "description": "Product: Dog Food Bag (Premium)",
+        "category": "product"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1768042230927-a3dbc38bbc86?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwyfHxjYXQlMjBwbGF5aW5nJTIwd2l0aCUyMHRveXxlbnwwfHx8fDE3NzI2OTQyNDh8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Product: Cat Scratching Post/Toy",
+        "category": "product"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1714068691256-cd3d65f97795?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwzfHxkb2clMjBmb29kJTIwYmFnfGVufDB8fHx8MTc3MjY5NDI0Nnww&ixlib=rb-4.1.0&q=85",
+        "description": "Product: Dog Bowl/Feeding",
+        "category": "product"
+      }
+    ],
+    "testimonials": [
+      {
+        "url": "https://images.unsplash.com/photo-1634416272769-4f578d3e8357?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMGh1Z2dpbmclMjBkb2clMjBvdXRkb29yc3xlbnwwfHx8fDE3NzI2OTQyNDh8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Testimonial 1: Woman hugging dog",
+        "category": "testimonial"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1659741366451-f418e7eceaba?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwyfHxtYW4lMjBob2xkaW5nJTIwY2F0JTIwaW5kb29yc3xlbnwwfHx8fDE3NzI2OTQyNDl8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Testimonial 2: Man holding cat",
+        "category": "testimonial"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Install 'framer-motion' for bouncy animations.",
+    "Install 'lucide-react' for icons.",
+    "Add the fonts 'Fraunces' and 'Quicksand' via Google Fonts in index.html or import in CSS.",
+    "Create a 'Navbar' that floats (glassmorphism) but has a pill shape.",
+    "Hero Section: Use a split layout with a massive 'Blob' shape behind the image.",
+    "Features Section: Use the Bento Grid (Mode A) to showcase: 'Natural Foods', 'Grooming Spa', 'Play Area'.",
+    "Testimonials: Use a marquee or horizontal scroll. Do not use static cards.",
+    "Footer: Make it 'Sticky' or give it a curve at the top like a hill.",
+    "Ensure 'data-testid' is present on all buttons and inputs."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. Avoid this.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "You MUST NOT apply universal transition. Eg: 'transition: all'.",
+    "You MUST NOT center align the app container.",
+    "Every interaction needs micro-animations - hover states, transitions.",
+    "Use 2-3x more spacing than feels comfortable."
+  ]
+}
