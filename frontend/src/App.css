@@ -1,34 +1,120 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* Glassmorphism Navbar */
+.glass-nav {
+  background: rgba(255, 251, 245, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(229, 224, 216, 0.5);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+/* Primary button styling */
+.btn-primary {
+  background: #FF8FAB;
+  color: white;
+  border-radius: 9999px;
+  padding: 1rem 2rem;
+  font-weight: 700;
+  font-size: 1.125rem;
+  box-shadow: 0 8px 24px rgba(255, 143, 171, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 32px rgba(255, 143, 171, 0.45);
 }
 
-.App-link {
-    color: #61dafb;
+.btn-primary:active {
+  transform: scale(0.95);
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+/* Secondary button styling */
+.btn-secondary {
+  background: white;
+  color: #FF8FAB;
+  border: 2px solid #FF8FAB;
+  border-radius: 9999px;
+  padding: 1rem 2rem;
+  font-weight: 700;
+  font-size: 1.125rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background: #FF8FAB;
+  color: white;
+}
+
+/* Card styling */
+.feature-card {
+  background: white;
+  border-radius: 2rem;
+  padding: 2rem;
+  border: 1px solid rgba(244, 241, 234, 0.5);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Product card */
+.product-card {
+  background: white;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  border: 1px solid rgba(244, 241, 234, 0.5);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Testimonial card */
+.testimonial-card {
+  background: white;
+  border-radius: 2rem;
+  padding: 2rem;
+  min-width: 360px;
+  border: 1px solid rgba(244, 241, 234, 0.5);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+/* Footer curve */
+.footer-curve {
+  background: #26547C;
+  border-radius: 3rem 3rem 0 0;
+}
+
+/* Blob shapes */
+.blob-pink {
+  background: #FF8FAB;
+  opacity: 0.6;
+}
+
+.blob-yellow {
+  background: #FFD166;
+  opacity: 0.5;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4F1EA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FF8FAB;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF7AA2;
 }
